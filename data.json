@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-02T09:57:00-05:00",
+  "generated_at": "2026-12-07T10:30:00-05:00",
   "vendors": [
     {
       "vendor_name": "Crossbeam",
@@ -23,15 +23,27 @@
         "Glean (via Crossbeam MCP)",
         "Google Sheets (Offline Partners)",
         "Superhuman (Crossbeam AI Connector)",
-        "AWS Partner Central Lead Enrichment (early access)"
+        "AWS Partner Central Lead Enrichment (early access)",
+        "AWS Account Mapping and Planning (early access; AWS launch partner)",
+        "Tines (native connector)"
       ],
       "integration_count": "Not explicitly published; positioned as 'unlimited integrations' on Supernode/Enterprise tiers",
       "ecosystem_size": "~30,000 companies/GTM teams on the combined network post-Reveal merger",
       "last_funding_round": "Series C, $76M, October 26, 2021, led by Andreessen Horowitz",
       "total_funding": "~$116.85M across 4 rounds",
       "g2_rating": "4.8",
-      "g2_review_count": "417",
+      "g2_review_count": "419",
       "recent_features": [
+        {
+          "feature": "Named a launch partner for AWS Account Mapping and Planning in AWS Partner Central (AWS GA Nov 20, 2026); Crossbeam's integration, in early access, sends any Crossbeam segment to AWS in one click and shows AWS program eligibility, solution category, Marketplace engagement and co-sell propensity next to partner overlaps",
+          "date": "2026-12-01",
+          "source": "https://www.crossbeam.com/event-registration/crossbeam-at-aws-re-invent"
+        },
+        {
+          "feature": "Tines 3B added a native Crossbeam connector",
+          "date": "2026-11-04",
+          "source": "https://www.tines.com/3b/product-updates/2026-11/"
+        },
         {
           "feature": "AWS Partner Central Lead Enrichment entered early access, importing enriched AWS partner leads into Crossbeam and associating them with the AWS Partner Central partner and AWS Enriched Leads population",
           "date": "2026-10-15",
@@ -149,6 +161,14 @@
         {
           "label": "Crossbeam AWS Lead Enrichment setup guide",
           "url": "https://help.crossbeam.com/en/articles/17639563-aws-lead-enrichment-integration"
+        },
+        {
+          "label": "Crossbeam: AWS Account Mapping launch partner",
+          "url": "https://www.crossbeam.com/event-registration/crossbeam-at-aws-re-invent"
+        },
+        {
+          "label": "Tines 3B November 2026 product updates (Crossbeam connector)",
+          "url": "https://www.tines.com/3b/product-updates/2026-11/"
         }
       ]
     },
@@ -242,8 +262,13 @@
       "last_funding_round": "Series B, $29M CAD/USD, May 26, 2021 (some sources cite $35M CAD)",
       "total_funding": "~$38M (across Seed and Series A/B rounds)",
       "g2_rating": "4.7",
-      "g2_review_count": "953",
+      "g2_review_count": "965",
       "recent_features": [
+        {
+          "feature": "AI Partner Support Agent introduced (live webinar Nov 18, 2026): answers partners in PartnerStack Messages in the program's voice and language from uploaded files, then hands off to a person in the same thread; included in every PartnerStack package",
+          "date": "2026-11-18",
+          "source": "https://partnerstack.com/platform/partner-support-agent"
+        },
         {
           "feature": "AppDirect acquired PartnerStack, combining PartnerStack's PRM and partner network with AppDirect subscription commerce and Tackle.io; AppDirect said programs, contacts, and the current PartnerStack experience would remain unchanged during integration",
           "date": "2026-04-14",
@@ -319,6 +344,10 @@
         {
           "label": "PartnerStack Spark pricing and features",
           "url": "https://partnerstack.com/platform/spark"
+        },
+        {
+          "label": "PartnerStack AI Partner Support Agent",
+          "url": "https://partnerstack.com/platform/partner-support-agent"
         }
       ]
     },
@@ -335,15 +364,26 @@
         "HubSpot",
         "Marketo",
         "Highspot",
-        "Impartner CPQ"
+        "Impartner CPQ",
+        "Impartner MCP (Claude, ChatGPT, Microsoft Copilot Studio, Gemini Enterprise)"
       ],
       "integration_count": "Not explicitly published",
       "ecosystem_size": "Not explicitly published (positions itself as serving 'millions of partners worldwide' across its customer base per TrustRadius profile)",
       "last_funding_round": "$35M growth capital from CIBC Innovation Banking, May 2022",
       "total_funding": "~$113-145M (includes $50M growth round led by Brighton Park Capital, October 2021, plus $35M CIBC growth capital, 2022)",
       "g2_rating": "4.4",
-      "g2_review_count": "576",
+      "g2_review_count": "579",
       "recent_features": [
+        {
+          "feature": "Impartner MCP launched, connecting Claude, ChatGPT, Microsoft Copilot (via Copilot Studio) and Google Gemini Enterprise to live PRM pipeline, deal registration and account data under existing permissions",
+          "date": "2026-11-17",
+          "source": "https://www.afp.com/en/infos/impartner-launches-mcp-server-connect-ai-assistants-live-prm-data"
+        },
+        {
+          "feature": "Aimi Analytics launched: natural-language custom reports, shareable dashboards, and peer benchmarks drawn from Impartner's 500+ customer network",
+          "date": "2026-11-10",
+          "source": "https://impartner.com/resources/blog/impartner-launches-aimi-analytics-to-bring-natural-language-answers-and-peer-benchmarks-to-partner-programs"
+        },
         {
           "feature": "Named a Leader in G2's Fall 2026 Enterprise PRM Grid and ranked No. 1 in Mid-Market Through-Channel Marketing; the announcement cites 4.5/5 across 554 Grid reviews and 91% Likelihood to Recommend",
           "date": "2026-10-22",
@@ -430,6 +470,14 @@
         {
           "label": "Impartner G2 Fall 2026 Enterprise PRM Grid recognition",
           "url": "https://impartner.com/resources/press-releases/impartner-named-a-leader-in-g2-s-enterprise-prm-grid-ranked-no-1-in-mid-market-through-channel-marketing"
+        },
+        {
+          "label": "Business Wire via AFP: Impartner launches MCP server",
+          "url": "https://www.afp.com/en/infos/impartner-launches-mcp-server-connect-ai-assistants-live-prm-data"
+        },
+        {
+          "label": "Impartner: Aimi Analytics launch",
+          "url": "https://impartner.com/resources/blog/impartner-launches-aimi-analytics-to-bring-natural-language-answers-and-peer-benchmarks-to-partner-programs"
         }
       ]
     },
@@ -449,15 +497,28 @@
         "Tipalti",
         "Marketo",
         "MCP server (early access)",
-        "Zapier (embedded no-code integration; 9,000+ apps)"
+        "Zapier (embedded no-code integration; 9,000+ apps)",
+        "Slack",
+        "Microsoft Teams",
+        "Claude (via ZINFI MCP connector)"
       ],
       "integration_count": "Zapier integration connects URM to 9,000+ business applications; ZINFI does not publish a separate native-integration total",
       "ecosystem_size": "Not explicitly published; ~$23M annual revenue per ZoomInfo/Prospeo estimate",
       "last_funding_round": "None - bootstrapped/self-funded (no venture capital raised)",
       "total_funding": "$0 - ZINFI is fully bootstrapped, no VC funding on record (per PitchBook and Tracxn profiles)",
       "g2_rating": "4.9",
-      "g2_review_count": "738",
+      "g2_review_count": "749",
       "recent_features": [
+        {
+          "feature": "ZINFI AI Studio launched with 50 governed AI use cases across the six UPM zones; customers set each use case's autonomy level (Foundation to Autonomous) with an 'Autonomy Dial', and nothing runs Autonomous by default",
+          "date": "2026-11-23",
+          "source": "https://www.zinfi.com/resources/press-releases/ai-studio-partner-management-software/"
+        },
+        {
+          "feature": "Omnichannel and headless partner management launched: one governed assistant across the partner portal, Slack, Microsoft Teams and Claude (via ZINFI's MCP connector), with UPM capabilities exposed headless to approved clients; AI+ pricing is consumption-based",
+          "date": "2026-11-12",
+          "source": "https://www.pressconnects.com/press-release/story/144969/omnichannel-and-headless-partner-management-arrive-in-zinfi-unified-partner-management/"
+        },
         {
           "feature": "JSX pricing page now lists Starter from $1,450/mo and Professional from $2,350/mo, plus setup fees; the same page's up-to-250-partner summary retains higher $2,250/$3,500 monthly prices",
           "date": "2026-09-16",
@@ -549,6 +610,14 @@
         {
           "label": "ZINFI Zapier integration announcement",
           "url": "https://www.zinfi.com/resources/press-releases/zinfi-zapier-urm-integration/"
+        },
+        {
+          "label": "ZINFI AI Studio press release",
+          "url": "https://www.zinfi.com/resources/press-releases/ai-studio-partner-management-software/"
+        },
+        {
+          "label": "ZINFI omnichannel and headless partner management release",
+          "url": "https://www.pressconnects.com/press-release/story/144969/omnichannel-and-headless-partner-management-arrive-in-zinfi-unified-partner-management/"
         }
       ]
     },
@@ -576,7 +645,7 @@
       "last_funding_round": "$43M majority growth investment from Invictus Growth Partners, July 26, 2022",
       "total_funding": "~$43M (Invictus Growth Partners round; prior funding history not separately disclosed)",
       "g2_rating": "4.4 (listed under 'Channelscaler' on G2 following the 2025 Allbound/Channel Mechanics merger)",
-      "g2_review_count": "476",
+      "g2_review_count": "477",
       "recent_features": [
         {
           "feature": "Channelscaler appointed Rachel Fernandes SVP of Product and Jess Green SVP of Sales, citing an enterprise-growth phase and accelerated investment in AI, ecosystem intelligence, and a unified platform",
@@ -686,7 +755,7 @@
       "website": "https://www.workspan.com/",
       "pricing_public": "partial (Playmaker is publicly priced; core WorkSpan Maestro/enterprise platform remains quote-based)",
       "pricing_starting": "Playmaker Starter: $99/user/month (up to 3 partners); WorkSpan Maestro/core enterprise platform: custom quote",
-      "pricing_notes": "WorkSpan's public pricing is for Playmaker, a separate partner-revenue playbook product, not its core enterprise platform. As of October 16, 2026, USD monthly plans are Starter: $99/user/month for up to 3 partners; Grow: $249/user/month for up to 7 partners; Scale: $499/user/month for up to 13 partners. Playmaker includes a free partner assessment and the first 30 days to run plays at no charge; extra-partner fees are not stated. WorkSpan Maestro/core enterprise platform pricing remains custom and is not published. Source: https://www.workspan.com/playmaker/pricing",
+      "pricing_notes": "WorkSpan's public pricing is for Playmaker, a separate partner-revenue playbook product launched November 10, 2026, not its core enterprise platform. USD plans, per user/month billed monthly: Free for 30 days (up to 3 partners); Starter $99 (3 partners); Grow $249 (7 partners, including 1 free); Scale $499 (13 partners, including 2 free). Each additional partner is $49/month on any paid plan. WorkSpan Maestro/core enterprise platform pricing remains custom and is not published. Sources: https://www.workspan.com/playmaker/pricing, https://www.courier-journal.com/press-release/story/254289/workspan-playmaker-launches-partner-revenue-playbooks-in-3-minutes/",
       "key_integrations": [
         "AWS ACE (Partner Central)",
         "Microsoft Partner Center",
@@ -705,6 +774,11 @@
       "g2_rating": "4.3",
       "g2_review_count": "29",
       "recent_features": [
+        {
+          "feature": "WorkSpan Playmaker formally launched: ranks partner plays for AWS, Microsoft, Google Cloud, Cisco, Snowflake and others in about 3 minutes across seven areas; free for 30 days for up to 3 partners, then $99/user/month plus $49 per additional partner",
+          "date": "2026-11-10",
+          "source": "https://www.courier-journal.com/press-release/story/254289/workspan-playmaker-launches-partner-revenue-playbooks-in-3-minutes/"
+        },
         {
           "feature": "WorkSpan published public pricing for Playmaker, a separate partner-revenue playbook product: Starter $99, Grow $249, and Scale $499 per user/month; first 30 days are free. Core WorkSpan Maestro/enterprise pricing remains custom",
           "date": "2026-10-16",
@@ -764,6 +838,10 @@
         {
           "label": "WorkSpan Playmaker public pricing",
           "url": "https://www.workspan.com/playmaker/pricing"
+        },
+        {
+          "label": "WorkSpan Playmaker launch press release",
+          "url": "https://www.courier-journal.com/press-release/story/254289/workspan-playmaker-launches-partner-revenue-playbooks-in-3-minutes/"
         }
       ]
     },
