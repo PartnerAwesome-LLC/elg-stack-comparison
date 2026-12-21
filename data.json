@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:30:00-05:00",
+  "generated_at": "2026-12-21T10:30:00-05:00",
   "vendors": [
     {
       "vendor_name": "Crossbeam",
@@ -25,7 +25,10 @@
         "Superhuman (Crossbeam AI Connector)",
         "AWS Partner Central Lead Enrichment (early access)",
         "AWS Account Mapping and Planning (early access; AWS launch partner)",
-        "Tines (native connector)"
+        "Tines (native connector)",
+        "Microsoft Copilot Studio (Crossbeam MCP)",
+        "Slackbot (Crossbeam MCP via Slack app)",
+        "Okta Cross App Access (MCP authentication)"
       ],
       "integration_count": "Not explicitly published; positioned as 'unlimited integrations' on Supernode/Enterprise tiers",
       "ecosystem_size": "~30,000 companies/GTM teams on the combined network post-Reveal merger",
@@ -35,9 +38,19 @@
       "g2_review_count": "419",
       "recent_features": [
         {
+          "feature": "Crossbeam Academy relaunched as open, login-free training built for AI tools to read: 31 live courses of 20 minutes or less, role/goal learning paths, lessons that end in an action in Crossbeam or via the Crossbeam MCP, and courses now drafted internally with a Claude skill; existing ELG certifications remain valid",
+          "date": "2026-12-17",
+          "source": "https://www.crossbeam.com/product-updates/how-we-rebuilt-crossbeam-academy-with-claude"
+        },
+        {
           "feature": "Named a launch partner for AWS Account Mapping and Planning in AWS Partner Central (AWS GA Nov 20, 2026); Crossbeam's integration, in early access, sends any Crossbeam segment to AWS in one click and shows AWS program eligibility, solution category, Marketplace engagement and co-sell propensity next to partner overlaps",
           "date": "2026-12-01",
           "source": "https://www.crossbeam.com/event-registration/crossbeam-at-aws-re-invent"
+        },
+        {
+          "feature": "November 12 release (not captured in earlier refreshes): Automations generally available (Slack alerts with a recommended next step; Connector with platform fee, Supernode, Enterprise); Crossbeam MCP now available in Slackbot and Microsoft Copilot Studio, with three new read-only MCP tools (partner opportunity context, saved Lists, Partner Wishlist); Okta Cross App Access for MCP (Supernode/Enterprise); product-line sync from any Salesforce object; a unified API page with API filters; Partner Wishlist sync from Salesforce or Snowflake",
+          "date": "2026-11-12",
+          "source": "https://help.crossbeam.com/en/articles/17826947-crossbeam-product-release-notes-11-12-2026"
         },
         {
           "feature": "Tines 3B added a native Crossbeam connector",
@@ -169,6 +182,14 @@
         {
           "label": "Tines 3B November 2026 product updates (Crossbeam connector)",
           "url": "https://www.tines.com/3b/product-updates/2026-11/"
+        },
+        {
+          "label": "Crossbeam product update (2026-12-17)",
+          "url": "https://www.crossbeam.com/product-updates/how-we-rebuilt-crossbeam-academy-with-claude"
+        },
+        {
+          "label": "Crossbeam release notes (2026-11-12)",
+          "url": "https://help.crossbeam.com/en/articles/17826947-crossbeam-product-release-notes-11-12-2026"
         }
       ]
     },
@@ -262,8 +283,18 @@
       "last_funding_round": "Series B, $29M CAD/USD, May 26, 2021 (some sources cite $35M CAD)",
       "total_funding": "~$38M (across Seed and Series A/B rounds)",
       "g2_rating": "4.7",
-      "g2_review_count": "965",
+      "g2_review_count": "964",
       "recent_features": [
+        {
+          "feature": "Parent company AppDirect acquired Harbr Data, a data marketplace platform with an MCP interface for AI agents; Harbr keeps its brand inside the AppDirect ecosystem, terms not disclosed; no PartnerStack product change announced",
+          "date": "2026-12-15",
+          "source": "https://www.appdirect.com/about/press/releases/appdirect-adds-data-marketplace-platform-to-agentic-commerce-ecosystem-with-acquisition-of-harbr-data"
+        },
+        {
+          "feature": "G2 Winter 2027 badges (reports published December 1; verified on G2 December 21): Relationship Leader and Usability Leader in Partner Relationship Management; Results, Implementation, Usability and Relationship Leader in Partner Ecosystem Platforms",
+          "date": "2026-12-01",
+          "source": "https://www.g2.com/best-software-companies/top-sales"
+        },
         {
           "feature": "AI Partner Support Agent introduced (live webinar Nov 18, 2026): answers partners in PartnerStack Messages in the program's voice and language from uploaded files, then hands off to a person in the same thread; included in every PartnerStack package",
           "date": "2026-11-18",
@@ -348,6 +379,18 @@
         {
           "label": "PartnerStack AI Partner Support Agent",
           "url": "https://partnerstack.com/platform/partner-support-agent"
+        },
+        {
+          "label": "PartnerStack AppDirect release (2026-12-15)",
+          "url": "https://www.appdirect.com/about/press/releases/appdirect-adds-data-marketplace-platform-to-agentic-commerce-ecosystem-with-acquisition-of-harbr-data"
+        },
+        {
+          "label": "PartnerStack G2 listing (2026-12-01)",
+          "url": "https://www.g2.com/best-software-companies/top-sales"
+        },
+        {
+          "label": "PartnerStack G2 Winter 2027 (2026-12-01)",
+          "url": "https://company.g2.com/news/g2-winter-2027-reports"
         }
       ]
     },
@@ -372,8 +415,13 @@
       "last_funding_round": "$35M growth capital from CIBC Innovation Banking, May 2022",
       "total_funding": "~$113-145M (includes $50M growth round led by Brighton Park Capital, October 2021, plus $35M CIBC growth capital, 2022)",
       "g2_rating": "4.4",
-      "g2_review_count": "579",
+      "g2_review_count": "582",
       "recent_features": [
+        {
+          "feature": "Named a Leader in G2's Winter 2027 Enterprise PRM Grid for the third consecutive season (Leaders: Salesforce Partner Cloud, Impartner, impact.com), with the most enterprise reviews in the grid: 176 vs. 105 for Salesforce Partner Cloud and ZINFI",
+          "date": "2026-12-15",
+          "source": "https://impartner.com/resources/blog/impartner-leads-the-way-in-enterprise-partner-relationship-management"
+        },
         {
           "feature": "Impartner MCP launched, connecting Claude, ChatGPT, Microsoft Copilot (via Copilot Studio) and Google Gemini Enterprise to live PRM pipeline, deal registration and account data under existing permissions",
           "date": "2026-11-17",
@@ -478,6 +526,14 @@
         {
           "label": "Impartner: Aimi Analytics launch",
           "url": "https://impartner.com/resources/blog/impartner-launches-aimi-analytics-to-bring-natural-language-answers-and-peer-benchmarks-to-partner-programs"
+        },
+        {
+          "label": "Impartner blog (2026-12-15)",
+          "url": "https://impartner.com/resources/blog/impartner-leads-the-way-in-enterprise-partner-relationship-management"
+        },
+        {
+          "label": "Impartner G2 Enterprise Grid (2026-12-15)",
+          "url": "https://www.g2.com/reports/enterprise-grid-report-for-partner-relationship-management-prm-winter-2027.embed?secure[gated_consumer]=b89472d4-784d-47e7-8077-00ed307b29fc&secure[token]=b373ec54151b06041b4c5b5639b1c0433314c438ae17be8f4455590c34bca77f&tab=grid"
         }
       ]
     },
@@ -487,7 +543,7 @@
       "website": "https://www.zinfi.com/",
       "pricing_public": "yes",
       "pricing_starting": "$1,450/mo (Starter tier card; annual billing; $3,480 setup)",
-      "pricing_notes": "ZINFI's current JSX pricing page lists Starter at $1,450/mo ($17,400/yr) with $3,480 setup/configuration, and Professional at $2,350/mo ($28,200/yr) with $5,640 setup/configuration; Enterprise is custom, with setup at 20% of Year-1 price. All prices are billed annually. Important: the same page's package-summary table for programs up to 250 partners still lists Starter at $2,250/mo and Professional at $3,500/mo, an unexplained discrepancy with the tier cards. Confirm the applicable cohort price directly with ZINFI before budgeting. Source: https://www.zinfi.com/pricing/",
+      "pricing_notes": "ZINFI's current JSX pricing page lists Starter at $1,450/mo ($17,400/yr) with $3,480 setup/configuration, and Professional at $2,350/mo ($28,200/yr) with $5,640 setup/configuration; Enterprise is custom, with setup at 20% of Year-1 price. All prices are billed annually. As of December 21, 2026 the page no longer shows the older package-summary table ($2,250/$3,500) that conflicted with the tier cards; tier-card prices are unchanged. Source: https://www.zinfi.com/pricing/",
       "key_integrations": [
         "Salesforce",
         "Microsoft Dynamics 365",
@@ -507,8 +563,13 @@
       "last_funding_round": "None - bootstrapped/self-funded (no venture capital raised)",
       "total_funding": "$0 - ZINFI is fully bootstrapped, no VC funding on record (per PitchBook and Tracxn profiles)",
       "g2_rating": "4.9",
-      "g2_review_count": "749",
+      "g2_review_count": "750",
       "recent_features": [
+        {
+          "feature": "Named a Leader in G2's Winter PRM Grid (ZINFI's release calls it 'Winter 2026'; G2 labels the current season Winter 2027) with the highest Satisfaction score (95) and NPS (94) of the five Leaders and 4.9/5 from 749 reviews; G2 shows Results Leader and Usability Leader PRM Winter 2027 badges",
+          "date": "2026-12-02",
+          "source": "https://www.zinfi.com/resources/press-releases/partner-relationship-management-g2-winter-2026/"
+        },
         {
           "feature": "ZINFI AI Studio launched with 50 governed AI use cases across the six UPM zones; customers set each use case's autonomy level (Foundation to Autonomous) with an 'Autonomy Dial', and nothing runs Autonomous by default",
           "date": "2026-11-23",
@@ -618,6 +679,14 @@
         {
           "label": "ZINFI omnichannel and headless partner management release",
           "url": "https://www.pressconnects.com/press-release/story/144969/omnichannel-and-headless-partner-management-arrive-in-zinfi-unified-partner-management/"
+        },
+        {
+          "label": "ZINFI release (2026-12-02)",
+          "url": "https://www.zinfi.com/resources/press-releases/partner-relationship-management-g2-winter-2026/"
+        },
+        {
+          "label": "ZINFI G2 listing (2026-12-02)",
+          "url": "https://www.g2.com/best-software-companies/top-sales"
         }
       ]
     },
@@ -638,15 +707,21 @@
         "PartnerTap",
         "Structured.ai",
         "XTRM",
-        "Microsoft Marketplace (Azure MACC)"
+        "Microsoft Marketplace (Azure MACC)",
+        "Channelscaler MCP (Scailyn capabilities in external AI tools)"
       ],
       "integration_count": "Not explicitly published",
       "ecosystem_size": "Not explicitly published; claims customer acquisition increases of 55% and cost savings of 65% through partner-sourced business automation (marketing claim, not a partner-count figure)",
       "last_funding_round": "$43M majority growth investment from Invictus Growth Partners, July 26, 2022",
       "total_funding": "~$43M (Invictus Growth Partners round; prior funding history not separately disclosed)",
       "g2_rating": "4.4 (listed under 'Channelscaler' on G2 following the 2025 Allbound/Channel Mechanics merger)",
-      "g2_review_count": "477",
+      "g2_review_count": "478",
       "recent_features": [
+        {
+          "feature": "Channelscaler MCP brings Scailyn's capabilities (deal lookups, duplicate deal-registration flags, program content search, partner performance insights) into external AI tools; announced in Channelscaler's December 2026 recap, exact launch date not stated",
+          "date": "2026-12-14",
+          "source": "https://channelscaler.com/resources/blog/channelscaler-2026-wrapped-a-year-of-scaling-smarter/"
+        },
         {
           "feature": "Channelscaler appointed Rachel Fernandes SVP of Product and Jess Green SVP of Sales, citing an enterprise-growth phase and accelerated investment in AI, ecosystem intelligence, and a unified platform",
           "date": "2026-09-30",
@@ -746,6 +821,14 @@
         {
           "label": "Channelscaler SVP Product and SVP Sales appointments",
           "url": "https://www.globenewswire.com/news-release/2026/09/30/3371972/0/en/channelscaler-appoints-new-product-and-sales-leaders-to-drive-next-phase-of-growth.html"
+        },
+        {
+          "label": "Channelscaler blog (2026-12-14)",
+          "url": "https://channelscaler.com/resources/blog/channelscaler-2026-wrapped-a-year-of-scaling-smarter/"
+        },
+        {
+          "label": "Channelscaler Scailyn page (2026-12-14)",
+          "url": "https://channelscaler.com/scailyn-ai-agent/"
         }
       ]
     },
@@ -774,6 +857,11 @@
       "g2_rating": "4.3",
       "g2_review_count": "29",
       "recent_features": [
+        {
+          "feature": "Partnership to Pipeline introduced at Partner Signal Live: a 90-day program where a customer picks three partners and WorkSpan builds a playbook per partner, account plans and about 180 candidate referrals with account and opportunity briefs, starting from public and third-party data with no CRM integration required; pricing not stated",
+          "date": "2026-12-10",
+          "source": "https://www.workspan.com/blog/the-memory-model-is-holding-partnering-back"
+        },
         {
           "feature": "WorkSpan Playmaker formally launched: ranks partner plays for AWS, Microsoft, Google Cloud, Cisco, Snowflake and others in about 3 minutes across seven areas; free for 30 days for up to 3 partners, then $99/user/month plus $49 per additional partner",
           "date": "2026-11-10",
@@ -842,6 +930,14 @@
         {
           "label": "WorkSpan Playmaker launch press release",
           "url": "https://www.courier-journal.com/press-release/story/254289/workspan-playmaker-launches-partner-revenue-playbooks-in-3-minutes/"
+        },
+        {
+          "label": "WorkSpan WorkSpan blog (2026-12-10)",
+          "url": "https://www.workspan.com/blog/the-memory-model-is-holding-partnering-back"
+        },
+        {
+          "label": "WorkSpan event recap (2026-12-10)",
+          "url": "https://www.workspan.com/blog/the-seller-shouldn-t-have-to-remember-a-partner-signal-live-recap"
         }
       ]
     },
